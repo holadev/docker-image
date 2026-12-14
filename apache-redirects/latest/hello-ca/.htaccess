@@ -5230,10 +5230,6 @@ RedirectMatch 301 /sept1 https://secure.hellomagazine.ca/D491ZZZH
 RedirectMatch 301 /sept2 https://secure.hellomagazine.ca/D492ZZZH
 RedirectMatch 301 /sept3 https://secure.hellomagazine.ca/D493ZZZH
 RedirectMatch 301 /sept4 https://secure.hellomagazine.ca/D494ZZZH
-RedirectMatch 301 /jan1 https://secure.hellomagazine.ca/D511ZZZH
-RedirectMatch 301 /jan2 https://secure.hellomagazine.ca/D512ZZZH
-RedirectMatch 301 /jan3 https://secure.hellomagazine.ca/D513ZZZH
-RedirectMatch 301 /jan4 https://secure.hellomagazine.ca/D514ZZZH
 RedirectMatch 301 /gift https://secure.hellomagazine.ca/H481DEFH
 RedirectMatch 301 /give https://secure.hellomagazine.ca/G6N1GFTH
 
@@ -5283,6 +5279,16 @@ RedirectMatch 301 /news https://secure.hellomagazine.ca/J532ZZZH
 RedirectMatch 301 /multi https://secure.hellomagazine.ca/W55MMULH
 RedirectMatch 301 /sub https://secure.hellomagazine.ca/J683BLWH
 RedirectMatch 301 /blackfriday https://secure.hellomagazine.ca/M6NCBLKH
+
+RedirectMatch 301 /jan1 https://secure.hellomagazine.ca/D711ZZZH
+RedirectMatch 301 /jan2 https://secure.hellomagazine.ca/D712ZZZH
+RedirectMatch 301 /jan3 https://secure.hellomagazine.ca/D714ZZZH
+RedirectMatch 301 /jan4 https://secure.hellomagazine.ca/D71BZZZH
+RedirectMatch 301 /win1 https://secure.hellomagazine.ca/D713CHEH
+RedirectMatch 301 /win2 https://secure.hellomagazine.ca/D713MMEH
+RedirectMatch 301 /win3 https://secure.hellomagazine.ca/D713TLMH
+RedirectMatch 301 /win4 https://secure.hellomagazine.ca/L713CONH
+RedirectMatch 301 /win5 https://secure.hellomagazine.ca/L713BRDH
 
 
 # Not generated sections
